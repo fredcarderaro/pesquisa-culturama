@@ -17,10 +17,10 @@
     <h1>Pesquisa Online</h1>
   </header>
 
-  <section>s
+  <section>
     <form action="" method="GET">
       <!-- Dados pessoais -->
-      <fieldset>
+      <!--       <fieldset>
         <legend>Dados Pessoais</legend>
         <label for="userName">Nome</label>
         <input type="text" name="userName" required>
@@ -45,6 +45,24 @@
         <label for="userImage">Arquivo de imagem</label>
         <input type="file" accept="image/*" name="userImage">
         <br />
+      </fieldset> -->
+
+      <!-- Perfil -->
+      <fieldset>
+        <legend>Perfil</legend>
+        <p>Gênero:</p>
+        <input type="radio" name="userGender" value="Feminino">
+        <label for="userGender">Feminino</label>
+        <input type="radio" name="userGender" value="Masculino">
+        <label for="userGender">Masculino</label>
+        <input type="radio" name="userGender" value="notInformed">
+        <label for="userGender">Prefiro não informar</label>
+        <label for=""></label>
+        <input type="text">
+        <label for=""></label>
+        <input type="text">
+        <label for=""></label>
+        <input type="text">
       </fieldset>
 
       <button type="submit">botao1</button>

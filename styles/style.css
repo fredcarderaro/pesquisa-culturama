@@ -100,6 +100,15 @@ textarea:valid {
   border-color: green;
 }
 
+input[type="tel"] {
+  margin-bottom: 0;
+}
+
+small {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
 button {
   width: 100px;
   height: 30px;
